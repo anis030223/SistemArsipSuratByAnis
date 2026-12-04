@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar - Sistem Arsip Surat</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="daftar-container">
+        <div class="daftar-card">
+
+            <div class="daftar-logo">
+                <i class="fa-solid fa-folder-open"></i>
+            </div>
+
+            <h1>Sistem Arsip Surat</h1>
+            <p class="daftar-subtitle">Silahkan daftar untuk mengelola arsip surat</p>
+
+            <form action="proses_register.php" method="POST">
+
+                <div class="daftar-form-group">
+                    <label>Nama Lengkap</label>
+                    <div class="daftar-input-wrapper">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" name="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+                </div>
+
+                <div class="daftar-form-group">
+                    <label>Email</label>
+                    <div class="daftar-input-wrapper">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" name="email" placeholder="Masukkan email" required>
+                    </div>
+                </div>
+
+                <div class="daftar-form-group">
+                    <label>Password</label>
+                    <div class="daftar-input-wrapper">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" name="password" placeholder="Buat password" required>
+                    </div>
+                </div>
+
+                <div class="daftar-form-group">
+                    <label>Konfirmasi Password</label>
+                    <div class="daftar-input-wrapper">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" name="konfirmasi_password" placeholder="Ulangi password" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="daftar-button">Daftar</button>
+
+            </form>
+
+            <div class="daftar-link">
+                Sudah punya akun?
+                <a href="login.html">Login</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

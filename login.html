@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistem Arsip Surat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="logo">
+            <i class="fa-solid fa-folder-open"></i>
+        </div>
+
+        <div class="login-header">
+            <div id="pesan-berhasil" style="display:none; background:#d4edda; color:#155724; padding:12px; border-radius:10px; text-align:center; margin-bottom:15px; font-weight:bold;">
+                ✅ Pendaftaran Berhasil! Silahkan Login
+            </div>
+
+            <script>
+                if(window.location.search.includes('daftar=berhasil')){
+                    document.getElementById('pesan-berhasil').style.display = 'block';
+                }
+            </script>
+            <h1>Sistem Arsip Surat</h1>
+            <p>Silahkan login untuk mengelola arsip surat</p>
+        </div>
+
+        <form action="proses_login.php" method="POST">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <div class="input-wrapper">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="input-wrapper">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" name="password" placeholder="Masukkan password Anda" required>
+                </div>
+            </div>
+
+            <button type="submit" class="login-button">Login</button>
+        </form>
+
+        <div class="register-text">
+            Belum punya akun?
+            <a href="register.html">Daftar</a>
+        </div>
+
+        <div class="footer">
+            © 2026 ARSIPKU · Sistem Arsip Surat By Anis
+        </div>
+    </div>
+
+</body>
+</html>
